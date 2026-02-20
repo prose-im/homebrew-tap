@@ -1,12 +1,12 @@
 cask "prose" do
-  version "0.14.0"
+  version "0.14.1"
 
   arch arm: "aarch64", intel: "x86_64"
   arch_short = on_arch_conditional arm: "aarch64", intel: "x64"
   platform = "macos"
 
-  sha256 arm:   "13e671d8241cb51e4b423a57a49742556912e0bd38d5ded63bdddced522e000e",
-         intel: "bc94460d079ebd526e530fb76861b3156879fc885f9b0c65d199b05e6487ee54"
+  sha256 arm:   "1e91fe68102067f137782dd9398d0e24440c1254b4362776eb9159588f418ae9",
+         intel: "bff8c5427b79345cce591ffd1c46731b2fd6b8eeff20caed1d065de3547ad904"
 
   url "https://files.prose.org/apps/versions/#{version}/#{platform}/#{arch}/Prose_#{version}_#{arch_short}.dmg"
   name "Prose"
